@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; object-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<title>조현찬 | AI Engineer</title>
+<title>조현찬 | AI Engineer 포트폴리오</title>
 <meta name="description" content="AI가 내놓은 답을 그대로 믿지 않는 서비스를 만듭니다. 국민대학교 인공지능학부 조현찬의 프로젝트와 수상·평가 기록입니다.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="조현찬 | AI Engineer">
+<meta property="og:title" content="조현찬 | AI Engineer 포트폴리오">
 <meta property="og:description" content="AI가 내놓은 답을 그대로 믿지 않는 서비스를 만듭니다.">
 <meta property="og:url" content="https://chohyeonchan.github.io/">
 <meta property="og:image" content="https://chohyeonchan.github.io/assets/img/profile.jpg">
@@ -37,7 +37,7 @@
       <h1>조현찬</h1>
       <p class="lead">AI가 내놓은 답을 그대로 믿지 않는 서비스를 만듭니다.</p>
       <p>국민대학교 인공지능학부에 재학 중이고, AI 엔지니어링과 데이터 분석에 관심이 있습니다. 복잡한 구현은 AI 도구를 적극 활용해 빠르게 만들되, '무엇을 만들지'와 '어디까지 AI를 믿을지'는 직접 판단합니다.</p>
-      <p>AI가 인용한 근거가 원문에 없으면 해당 항목을 자동으로 폐기하도록 만들어 실제 AI 호출 12샘플에서 환각 0건을 확인했고, 오답이 치명적인 복지 정보 영역은 LLM 호출 없는 결정론적 규칙으로 설계해 <strong>1,184개 입력 조합을 전수 감사</strong>했습니다.</p>
+      <p>AI가 인용한 근거가 원문에 없으면 해당 항목을 자동으로 폐기하도록 만들어 실제 AI 호출 12샘플에서 인용 불일치(환각) 0건을 확인했고, 오답이 치명적인 복지 정보 영역은 LLM 호출 없는 결정론적 규칙으로 설계해 <strong>1,184개 입력 조합을 전수 감사</strong>했습니다.</p>
       <div class="actions">
         <a class="btn btn-main" href="#projects">프로젝트 보기</a>
         <a class="btn" href="mailto:dragonpony@naver.com">이메일 보내기</a>
@@ -103,7 +103,7 @@
         <span class="date">2026.07</span>
         <div>
           <h3>AX 인재전쟁 'AI 인재' 선정</h3>
-          <p>참가자 5,300명 중 상위 10%로 'AI 인재'에 선정됐고, 본선에는 진출하지 못했습니다.<span class="nb">채널톡·무신사·카카오페이증권</span> 3사 과제에 각각 별도 도구를 만들어 전부 제출했습니다.</p>
+          <p>참가자 5,300명 중 상위 10%로 'AI 인재'에 선정됐고, 본선에는 진출하지 못했습니다. <span class="nb">채널톡·무신사·카카오페이증권</span> 3사 과제에 각각 별도 도구를 만들어 전부 제출했습니다.</p>
         </div>
       </li>
       <li>
@@ -172,7 +172,7 @@
         <h3>받을각</h3>
         <p class="what">정부·지자체 지원제도 매칭 웹앱</p>
         <p class="meta">2026.07, K-AI 콘텐츠 공모전, 3인 팀 팀장, <span class="nb">기획·개발</span></p>
-        <p>로그인·개인정보 수집 없이 6문항만으로 지금 신청 가능한 지원제도를 30초 안에 찾아 줍니다. 개선 전 66건이던 자격 위반 추천을 하드필터로 바꿔 없앴고, 입력 가능한 1,184개 조합을 전수 감사해 0건을 확인했습니다.</p>
+        <p>로그인·개인정보 수집 없이 6문항만으로 신청 자격에 맞는 지원제도를 30초 안에 찾아 줍니다. 개선 전 66건이던 자격 위반 추천을 하드필터로 바꿔 없앴고, 입력 가능한 1,184개 조합을 전수 감사해 0건을 확인했습니다.</p>
         <p class="stack">JavaScript, GitHub Pages, GitHub Actions, 공공데이터 API</p>
         <div class="links">
           <a href="https://chohyeonchan.github.io/badeulgak/" target="_blank" rel="noopener">서비스 열기</a>
@@ -205,7 +205,7 @@
           <summary>구현 내용 보기</summary>
           <ul>
             <li>AI 결산이 「템포 상승」(자세 변경)을 「선수 교체」로 바꿔 쓰는 날조가 프롬프트 금지로 잡히지 않아, 사용자가 고른 결정 라벨을 그대로 인용하게 하고 인용 여부를 코드로 검증했습니다. 어긋나면 폐기하고 규칙 기반 서술로 대체합니다.</li>
-            <li>공격·수비 자세가 둘 다 순손해라 전략 간 32강 진출 확률 차이가 1.7%p뿐인 밸런스 버그를 실측으로 잡았습니다. 배율을 다시 설계하고 회귀 테스트 4개로 고정한 뒤, 정책별 4,000경기 실측에서 32강 진출 확률은 합리적으로 고르면 65.3%, 개입하지 않으면 55.0%였습니다.</li>
+            <li>공격·수비 자세가 둘 다 순손해인 밸런스 버그를 실측으로 잡았습니다. 배율을 다시 설계하고 회귀 테스트 4개로 고정했습니다. 공개 코드의 시뮬레이션(정책별 4,000경기)에서 32강 진출 확률은 합리적 플레이 75.0%, 개입하지 않으면 55.0%입니다.</li>
             <li>실존 선수의 개인 능력치는 만들지 않고 배치 적합도만으로 팀 전력을 계산했고, 사운드는 Web Audio로 전량 합성해 음원 파일이 0개입니다.</li>
             <li>기획서 접수부터 최종 제출까지 8일 걸렸고, 엔진 규칙 테스트는 41개(vitest)입니다.</li>
           </ul>
